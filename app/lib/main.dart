@@ -183,15 +183,9 @@ class _SplashOverlayState extends State<_SplashOverlay>
                               ),
                             ),
                           ),
-                      child: ClipRect(
-                        child: Align(
-                          alignment: Alignment.centerLeft,
-                          widthFactor: 0.42,
-                          child: Image.asset(
-                            'assets/images/logo.png',
-                            height: 56,
-                          ),
-                        ),
+                      child: Image.asset(
+                        'assets/images/logo2.png',
+                        height: 56,
                       ),
                     ),
                   ),
