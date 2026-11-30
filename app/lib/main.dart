@@ -160,36 +160,6 @@ class _SplashOverlayState extends State<_SplashOverlay>
               builder: (_, _) => Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // Icon: slides in fast then decelerates with a spring
-                  FadeTransition(
-                    opacity: Tween<double>(begin: 0, end: 1).animate(
-                      CurvedAnimation(
-                        parent: _ctrl,
-                        curve: const Interval(0, 0.08),
-                      ),
-                    ),
-                    child: SlideTransition(
-                      position:
-                          Tween<Offset>(
-                            begin: const Offset(-0.5, 0),
-                            end: Offset.zero,
-                          ).animate(
-                            CurvedAnimation(
-                              parent: _ctrl,
-                              curve: const Interval(
-                                0,
-                                0.4,
-                                curve: Curves.elasticOut,
-                              ),
-                            ),
-                          ),
-                      child: Image.asset(
-                        'assets/images/logo2.png',
-                        height: 56,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
                   // "Buckets" — each letter zooms in slower than the last
                   for (int i = 0; i < _letters.length; i++)
                     ScaleTransition(
@@ -200,10 +170,11 @@ class _SplashOverlayState extends State<_SplashOverlay>
                           _letters[i],
                           style: const TextStyle(
                             fontFamily: 'Geist',
-                            fontSize: 32,
+                            fontSize: 44,
                             fontWeight: FontWeight.w700,
                             color: Colors.white,
                             height: 1,
+                            decoration: TextDecoration.none,
                           ),
                         ),
                       ),
